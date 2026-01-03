@@ -1,0 +1,261 @@
+/* =================================================
+   PREMIUM UI – BANGTOR AIRCOND
+================================================= */
+
+/* ---------- ROOT VARIABLE ---------- */
+:root {
+  --primary: #1e3a8a;
+  --primary-soft: #dbeafe;
+  --accent: #22c55e;
+  --dark: #0f172a;
+  --text: #334155;
+  --muted: #64748b;
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --radius-xl: 28px;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --shadow-soft: 0 20px 40px rgba(2, 6, 23, 0.08);
+  --shadow-hover: 0 30px 70px rgba(2, 6, 23, 0.15);
+}
+
+/* ---------- RESET ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', system-ui, sans-serif;
+}
+
+body {
+  background: linear-gradient(180deg, #f8fafc, #eef2ff);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- GLOBAL ---------- */
+.container {
+  max-width: 1180px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* ---------- HEADER ---------- */
+.header {
+  background:
+    linear-gradient(
+      rgba(15, 23, 42, 0.75),
+      rgba(15, 23, 42, 0.88)
+    ),
+    url("https://c.pxhere.com/images/ec/e7/fdaa24949d38f606d559bcfdaa08-1700554.jpg!d");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: white;
+  padding: 100px 20px 110px;
+  border-bottom-left-radius: 60px;
+  border-bottom-right-radius: 60px;
+}
+
+.header::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('https://www.transparenttextures.com/patterns/cubes.png');
+  opacity: 0.08;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 50px;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+.hero-text p {
+  margin: 22px 0;
+  font-size: 17px;
+  color: #e5e7eb;
+  max-width: 520px;
+}
+
+/* ---------- BUTTON ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 30px;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 15px 35px rgba(34, 197, 94, 0.45);
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 25px 60px rgba(34, 197, 94, 0.6);
+}
+
+/* ---------- HERO CARD ---------- */
+.hero-card {
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(14px);
+  border-radius: var(--radius-xl);
+  padding: 34px;
+  box-shadow: var(--shadow-soft);
+}
+
+.hero-card h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.hero-card p {
+  color: #e5e7eb;
+}
+
+/* ---------- SECTION ---------- */
+section h2 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 10px;
+  color: var(--dark);
+}
+
+.sub {
+  text-align: center;
+  color: var(--muted);
+  margin-bottom: 50px;
+}
+
+/* ---------- GRID CARD ---------- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow-soft);
+  transition: all 0.35s ease;
+  position: relative;
+}
+
+.card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(37, 99, 235, 0.08),
+    transparent
+  );
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.card:hover::after {
+  opacity: 1;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-hover);
+}
+
+.icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #2563eb, #60a5fa);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 24px;
+  margin-bottom: 18px;
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.price {
+  margin-top: 14px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+/* ---------- CTA ---------- */
+.cta {
+  margin-top: 100px;
+  padding: 90px 20px;
+  border-radius: 60px;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  text-align: center;
+  color: white;
+}
+
+.cta h2 {
+  color: white;
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+  margin-top: 90px;
+  padding: 40px 20px;
+  text-align: center;
+  color: var(--muted);
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 36px;
+  }
+
+  .hero-text p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
